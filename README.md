@@ -1,5 +1,3 @@
-# .github
-Grow a Garden Mod Menu for PC — mod menu script for Grow a Garden with auto farm, ESP, teleport and config profiles.
 <h1 align="center">🧭 Grow a Garden Mod Menu</h1>
 <p align="center"><sub>Grow a Garden · MOD MENU · LUA</sub></p>
 <p align="center"><b>Keyless · Tabbed menu · Config profiles</b></p>
